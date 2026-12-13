@@ -10,7 +10,7 @@
 # --------------------------------------------------------------------------------------
 
 resource "tls_private_key" "private_key" {
-  algorithm   = "EDSCA"
+  algorithm   = "ECDSA"
   ecdsa_curve = var.private_key_edsca_curve
 }
 
